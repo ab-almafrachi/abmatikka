@@ -1591,3 +1591,15 @@ button:focus-visible {
   width: 100%;
   border: 0;
 }
+
+/* Fallback link for blocked Tally embeds */
+.tally-fallback {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.95rem;
+}
+
+.tally-fallback a {
+  font-weight: 600;
+  text-decoration: underline;
+}
