@@ -1562,7 +1562,13 @@ button:focus-visible {
   color: var(--text-secondary);
 }
 
+/* Booking notice visibility: none = hidden, block = visible */
+:root {
+  --booking-notice-display: none;
+}
+
 .booking-notice {
+  display: var(--booking-notice-display);
   max-width: 760px;
   margin: 0 auto;
   padding: 20px 22px;
@@ -1594,8 +1600,9 @@ button:focus-visible {
 
 /* Fallback link for blocked Tally embeds */
 .tally-fallback {
-  text-align: center;
-  margin-top: 20px;
+  max-width: 760px;
+  margin: 0 auto 16px;
+  text-align: left;
   font-size: 0.95rem;
 }
 
